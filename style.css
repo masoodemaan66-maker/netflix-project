@@ -284,3 +284,115 @@ color: white;
   font-size: 40px;
   font-weight: 500;
 }
+
+
+/* ================= RESPONSIVE DESIGN ================= */
+
+/* TABLET */
+@media (max-width: 992px){
+
+  nav{
+    max-width: 90vw;
+  }
+
+  .main-section{
+    flex-wrap: wrap;
+  }
+
+  .faq-box{
+    max-width: 80vw;
+  }
+
+  h2{
+    font-size: 40px;
+  }
+
+  .footer{
+    max-width: 90vw;
+  }
+}
+
+
+/* MOBILE */
+@media (max-width: 600px){
+
+  /* HERO TEXT */
+  .hero > :nth-child(1){
+    font-size: 22px;
+  }
+
+  .hero > :nth-child(2),
+  .hero > :nth-child(3){
+    font-size: 16px;
+  }
+
+  /* NAVBAR */
+  nav{
+    flex-direction: column;
+    gap: 10px;
+    height: auto;
+  }
+
+  nav img{
+    width: 100px;
+    height: auto;
+  }
+
+  /* INPUT BOX */
+  .main input{
+    padding: 10px;
+    width: 100%;
+    font-size: 14px;
+  }
+
+  .btn-red2{
+    width: 100%;
+    margin-top: 10px;
+  }
+
+  /* TRENDING IMAGES */
+  .images{
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .images img{
+    width: 120px;
+  }
+
+  /* FEATURES SECTION */
+  .main-section{
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .text-1,
+  .text-2,
+  .text-3,
+  .text-4{
+    width: 90%;
+    font-size: 16px;
+  }
+
+  /* FAQ */
+  .faq-box{
+    max-width: 95vw;
+    font-size: 18px;
+    padding: 20px;
+  }
+
+  h4, h5{
+    font-size: 18px;
+    padding: 20px;
+  }
+
+  /* FOOTER */
+  .footer{
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+
+  .footer-item{
+    font-size: 18px;
+  }
+}
